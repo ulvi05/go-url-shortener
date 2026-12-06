@@ -1,0 +1,7 @@
+.git
+**/node_modules
+web/dist
+links.db*
+*.exe
+Dockerfile
+docker-compose.yml
